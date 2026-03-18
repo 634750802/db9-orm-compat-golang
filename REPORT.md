@@ -2,6 +2,16 @@
 
 Date: 2026-03-18
 
+## Validation
+
+R3 ran this repo locally on 2026-03-18 against a fresh staging db9 database on `pg.staging.db9.io`.
+
+Observed results:
+- `go test ./pgx_smoke -count=1 -v` -> pass
+- `go test ./stdlib_smoke -count=1 -v` -> pass
+- `go test ./gorm_smoke -count=1 -v` -> pass
+- `go test ./... -count=1` -> pass
+
 ## Scope
 
 This repo turns the current Go-side compatibility research into a runnable artifact.

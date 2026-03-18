@@ -2,6 +2,12 @@
 
 This repo packages the current Go-side compatibility evidence for db9 into one runnable place.
 
+Validated by `R3` on 2026-03-18 against `pg.staging.db9.io`:
+- `go test ./pgx_smoke -count=1 -v` -> pass
+- `go test ./stdlib_smoke -count=1 -v` -> pass
+- `go test ./gorm_smoke -count=1 -v` -> pass
+- `go test ./... -count=1` -> pass
+
 Current scope:
 - runnable smoke coverage for `GORM`
 - runnable smoke coverage for `pgx`
@@ -115,4 +121,3 @@ Direct driver-level smoke for:
 - `Ent`: unverified
 
 See `REPORT.md` for evidence and blocker breakdown.
-
